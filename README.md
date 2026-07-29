@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+📫 How to reach me:
+  - Mail : francois.fabre@etudiant.univ-reims.fr
+  - LinkedIn : www.linkedin.com/in/francoisfabre
+
+🔭 Bachelor's degree in Computer Science
+
+🌱 Currently learning High Performance Computing (HPC) and Simulation at Reims Champagne Ardenne's University (URCA)
+
 <!--
 **Fitz-V/Fitz-V** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
